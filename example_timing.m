@@ -10,7 +10,7 @@
 % negatively affected.
 
 mp_path = 'D:\Matlab\Multiprecision Computing Toolbox';
-mp_path = 'C:\The University of Manchester Dropbox\Stefan Guettel\Matlab\Multiprecision Computing Toolbox';
+%mp_path = 'C:\The University of Manchester Dropbox\Stefan Guettel\Matlab\Multiprecision Computing Toolbox';
 
 N = 1e3; Z = logspace(0,6,N); Z = Z(:); % approximation domain
 
@@ -379,5 +379,7 @@ rmpath(mp_path);
 
 err_phit_zt_40 = max(vecnorm(r2-F(t,Z(:)),inf));
 disp(['phi_t: t-uniform error for ZT with n = ', num2str(n), ' is: ' num2str(err_phit_zt_40)])
+
+
 
 
